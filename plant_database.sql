@@ -51,3 +51,7 @@ INSERT INTO notes (plant_id, purchase_date, store, notes) VALUES
 (5, '2024-08-12', 'Nursery', 'No longer in current collection.');
 
 COMMIT:
+
+SELECT * FROM plants;
+SELECT * FROM care;
+SELECT * FROM notes;
