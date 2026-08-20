@@ -50,7 +50,7 @@ INSERT INTO notes (plant_id, purchase_date, store, notes) VALUES
 (4, '2025-11-05', 'Target', 'Easy to propagate from cuttings.'),
 (5, '2024-08-12', 'Nursery', 'No longer in current collection.');
 
-COMMIT:
+COMMIT;
 
 SELECT * FROM plants;
 SELECT * FROM care;
